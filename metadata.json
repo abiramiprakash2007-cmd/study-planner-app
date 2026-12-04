@@ -1,0 +1,6 @@
+{
+  "name": "StudyDesk — Student Study Planner",
+  "description": "A clean, responsive student study planner to create, organize, filter, edit, and track daily study tasks with localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
